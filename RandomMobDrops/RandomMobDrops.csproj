@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>13</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>RandomMobDrops</RootNamespace>
+    <AssemblyName>RandomMobDrops</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>MonoGutsy</Authors>
+    <Description>Rewards players with guaranteed, weighted-random loot on every valid NPC kill.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="TShock" Version="6.1.0" />
+  </ItemGroup>
+
+</Project>
